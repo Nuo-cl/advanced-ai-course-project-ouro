@@ -1,0 +1,2122 @@
+{
+  "checkpoint": "ByteDance/Ouro-1.4B",
+  "loops": 4,
+  "selection_seed": 20261107,
+  "batch_seed": 20261207,
+  "case_ids_in_selection_order": [
+    "19374",
+    "13950",
+    "789",
+    "21515",
+    "10898",
+    "14467",
+    "1461",
+    "8134",
+    "29",
+    "9104",
+    "1399",
+    "7980",
+    "8794",
+    "18284",
+    "11991",
+    "12421",
+    "17196",
+    "2302",
+    "11760",
+    "19286",
+    "10415",
+    "18978",
+    "7916",
+    "12246",
+    "15631",
+    "15722",
+    "19650",
+    "16539",
+    "1355",
+    "4104",
+    "3106",
+    "2645",
+    "1394",
+    "13923",
+    "4749",
+    "10901",
+    "15699",
+    "4126",
+    "3631",
+    "12790",
+    "14",
+    "20877",
+    "2822",
+    "13456",
+    "5530",
+    "11471",
+    "19735",
+    "22",
+    "15506",
+    "8052",
+    "1141",
+    "17221",
+    "6059",
+    "1535",
+    "6854",
+    "18749",
+    "1373",
+    "8879",
+    "7755",
+    "9720",
+    "3334",
+    "2613",
+    "15074",
+    "8135",
+    "12364",
+    "11631",
+    "14617",
+    "13517",
+    "18170",
+    "7695",
+    "18946",
+    "19375",
+    "6948",
+    "4071",
+    "1876",
+    "5292",
+    "21759",
+    "16040",
+    "551",
+    "20802",
+    "3000",
+    "13009",
+    "225",
+    "1661",
+    "10548",
+    "7515",
+    "7191",
+    "21854",
+    "4718",
+    "20318",
+    "18792",
+    "5489",
+    "19102",
+    "2674",
+    "21434",
+    "13016",
+    "15678",
+    "5355",
+    "14998",
+    "8306",
+    "7224",
+    "4021",
+    "10821",
+    "3561",
+    "2789",
+    "5639",
+    "1012",
+    "2875",
+    "2462",
+    "17748",
+    "5925",
+    "8297",
+    "6226",
+    "3073",
+    "13484",
+    "13733",
+    "19662",
+    "14320",
+    "10544",
+    "8046",
+    "16288",
+    "11191",
+    "3619",
+    "14665",
+    "6950",
+    "1422",
+    "11588",
+    "5875",
+    "18619",
+    "15404",
+    "20787",
+    "15030",
+    "18263",
+    "14282",
+    "19231",
+    "14301",
+    "13091",
+    "7879",
+    "8601",
+    "4664",
+    "3890",
+    "11491",
+    "6036",
+    "17650",
+    "9355",
+    "2081",
+    "3307",
+    "12932",
+    "6778",
+    "16881",
+    "19846",
+    "19120",
+    "902",
+    "21193",
+    "20333",
+    "4651",
+    "5763",
+    "10626",
+    "14922",
+    "20349",
+    "4687",
+    "11415",
+    "9478",
+    "6386",
+    "2489",
+    "449",
+    "18462",
+    "13913",
+    "77",
+    "7024",
+    "20611",
+    "4339",
+    "10393",
+    "2260",
+    "3276",
+    "0",
+    "15885",
+    "8578",
+    "8020",
+    "19382",
+    "10135",
+    "17685",
+    "19892",
+    "9943",
+    "10395",
+    "756",
+    "6260",
+    "9021",
+    "10562",
+    "18639",
+    "3044",
+    "9010",
+    "4229",
+    "3076",
+    "20298",
+    "10864",
+    "5098",
+    "16675",
+    "19425",
+    "16059"
+  ],
+  "batches": [
+    {
+      "case_id": "19374",
+      "B10": "B10_h1_t3",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "99",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13950",
+      "B10": "B10_h0_t4",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "94",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "789",
+      "B10": "B10_h0_t0",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "99",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "21515",
+      "B10": "B10_h1_t4",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "90",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10898",
+      "B10": "B10_h1_t4",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "56",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14467",
+      "B10": "B10_h0_t2",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "89",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1461",
+      "B10": "B10_h1_t9",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "66",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8134",
+      "B10": "B10_h1_t7",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "57",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "29",
+      "B10": "B10_h1_t1",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "65",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "9104",
+      "B10": "B10_h1_t1",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "52",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1399",
+      "B10": "B10_h0_t5",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "66",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7980",
+      "B10": "B10_h1_t9",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "100",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8794",
+      "B10": "B10_h0_t9",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "52",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18284",
+      "B10": "B10_h1_t2",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "77",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "11991",
+      "B10": "B10_h0_t3",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "90",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "12421",
+      "B10": "B10_h1_t1",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "42",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "17196",
+      "B10": "B10_h1_t9",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "46",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2302",
+      "B10": "B10_h0_t2",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "49",
+      "excluded_neighbours_0based": "3"
+    },
+    {
+      "case_id": "11760",
+      "B10": "B10_h1_t7",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "43",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19286",
+      "B10": "B10_h0_t0",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "67",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10415",
+      "B10": "B10_h1_t1",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "89",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18978",
+      "B10": "B10_h0_t8",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "76",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7916",
+      "B10": "B10_h1_t9",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "53",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "12246",
+      "B10": "B10_h0_t6",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "38",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15631",
+      "B10": "B10_h0_t3",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "47",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15722",
+      "B10": "B10_h0_t9",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "68",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19650",
+      "B10": "B10_h1_t0",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "54",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "16539",
+      "B10": "B10_h1_t3",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "55",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1355",
+      "B10": "B10_h1_t5",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "91",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4104",
+      "B10": "B10_h1_t6",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "50",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3106",
+      "B10": "B10_h1_t1",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "49",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2645",
+      "B10": "B10_h1_t2",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "5",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1394",
+      "B10": "B10_h0_t3",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "55",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13923",
+      "B10": "B10_h0_t6",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "5",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4749",
+      "B10": "B10_h0_t7",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "92",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10901",
+      "B10": "B10_h1_t9",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "39",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15699",
+      "B10": "B10_h0_t2",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "40",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4126",
+      "B10": "B10_h0_t9",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "98",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3631",
+      "B10": "B10_h1_t0",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "26",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "12790",
+      "B10": "B10_h1_t8",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "83",
+      "excluded_neighbours_0based": "3 4"
+    },
+    {
+      "case_id": "14",
+      "B10": "B10_h1_t5",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "19",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20877",
+      "B10": "B10_h0_t3",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "25",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2822",
+      "B10": "B10_h1_t0",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "40",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13456",
+      "B10": "B10_h0_t0",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "54",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5530",
+      "B10": "B10_h1_t9",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "22",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "11471",
+      "B10": "B10_h1_t7",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "67",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19735",
+      "B10": "B10_h0_t0",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "91",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "22",
+      "B10": "B10_h1_t6",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "62",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15506",
+      "B10": "B10_h0_t4",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "56",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8052",
+      "B10": "B10_h0_t5",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "21",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1141",
+      "B10": "B10_h0_t4",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "45",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "17221",
+      "B10": "B10_h1_t1",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "17",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6059",
+      "B10": "B10_h1_t0",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "6",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1535",
+      "B10": "B10_h0_t5",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "30",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6854",
+      "B10": "B10_h1_t3",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "7",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18749",
+      "B10": "B10_h0_t4",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "15",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1373",
+      "B10": "B10_h1_t6",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "4",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8879",
+      "B10": "B10_h0_t3",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "1",
+      "excluded_neighbours_0based": "8"
+    },
+    {
+      "case_id": "7755",
+      "B10": "B10_h0_t0",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "60",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "9720",
+      "B10": "B10_h1_t8",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "74",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3334",
+      "B10": "B10_h0_t1",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "58",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2613",
+      "B10": "B10_h0_t4",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "48",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15074",
+      "B10": "B10_h0_t8",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "27",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8135",
+      "B10": "B10_h0_t7",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "32",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "12364",
+      "B10": "B10_h0_t5",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "62",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "11631",
+      "B10": "B10_h0_t6",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "59",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14617",
+      "B10": "B10_h0_t7",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "20",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13517",
+      "B10": "B10_h1_t1",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "18",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18170",
+      "B10": "B10_h0_t9",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "75",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7695",
+      "B10": "B10_h0_t8",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "83",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18946",
+      "B10": "B10_h1_t6",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "98",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19375",
+      "B10": "B10_h0_t1",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "65",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6948",
+      "B10": "B10_h1_t8",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "11",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4071",
+      "B10": "B10_h0_t6",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "3",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1876",
+      "B10": "B10_h0_t9",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "63",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5292",
+      "B10": "B10_h1_t1",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "29",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "21759",
+      "B10": "B10_h0_t9",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "17",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "16040",
+      "B10": "B10_h0_t2",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "29",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "551",
+      "B10": "B10_h0_t5",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "10",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20802",
+      "B10": "B10_h0_t4",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "96",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3000",
+      "B10": "B10_h0_t7",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "64",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13009",
+      "B10": "B10_h0_t0",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "11",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "225",
+      "B10": "B10_h0_t3",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "6",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1661",
+      "B10": "B10_h0_t1",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "42",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10548",
+      "B10": "B10_h0_t9",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "82",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7515",
+      "B10": "B10_h1_t7",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "12",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7191",
+      "B10": "B10_h0_t7",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "57",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "21854",
+      "B10": "B10_h1_t4",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "23",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4718",
+      "B10": "B10_h1_t4",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "33",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20318",
+      "B10": "B10_h1_t8",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "13",
+      "excluded_neighbours_0based": "8"
+    },
+    {
+      "case_id": "18792",
+      "B10": "B10_h0_t8",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "61",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5489",
+      "B10": "B10_h1_t6",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "32",
+      "excluded_neighbours_0based": "7"
+    },
+    {
+      "case_id": "19102",
+      "B10": "B10_h1_t3",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "27",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2674",
+      "B10": "B10_h1_t3",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "78",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "21434",
+      "B10": "B10_h0_t8",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "14",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13016",
+      "B10": "B10_h1_t4",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "15",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15678",
+      "B10": "B10_h0_t3",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "33",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5355",
+      "B10": "B10_h1_t4",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "44",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14998",
+      "B10": "B10_h0_t2",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "12",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8306",
+      "B10": "B10_h0_t5",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "97",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7224",
+      "B10": "B10_h0_t5",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "23",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4021",
+      "B10": "B10_h1_t3",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "71",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10821",
+      "B10": "B10_h1_t0",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "16",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3561",
+      "B10": "B10_h0_t8",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "44",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2789",
+      "B10": "B10_h0_t1",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "19",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5639",
+      "B10": "B10_h0_t6",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "26",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1012",
+      "B10": "B10_h1_t5",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "61",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2875",
+      "B10": "B10_h1_t8",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "34",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2462",
+      "B10": "B10_h0_t1",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "13",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "17748",
+      "B10": "B10_h1_t3",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "41",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5925",
+      "B10": "B10_h0_t2",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "53",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8297",
+      "B10": "B10_h1_t2",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "38",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6226",
+      "B10": "B10_h1_t8",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "97",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3073",
+      "B10": "B10_h0_t1",
+      "order10": "6",
+      "B100": "B100_h0",
+      "order100": "51",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13484",
+      "B10": "B10_h1_t4",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "64",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13733",
+      "B10": "B10_h0_t7",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "43",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19662",
+      "B10": "B10_h1_t9",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "31",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14320",
+      "B10": "B10_h1_t7",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "94",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10544",
+      "B10": "B10_h0_t6",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "46",
+      "excluded_neighbours_0based": "4"
+    },
+    {
+      "case_id": "8046",
+      "B10": "B10_h1_t9",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "1",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "16288",
+      "B10": "B10_h0_t6",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "87",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "11191",
+      "B10": "B10_h1_t2",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "25",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3619",
+      "B10": "B10_h1_t8",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "20",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14665",
+      "B10": "B10_h1_t2",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "63",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6950",
+      "B10": "B10_h1_t1",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "3",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "1422",
+      "B10": "B10_h1_t7",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "37",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "11588",
+      "B10": "B10_h0_t3",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "72",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5875",
+      "B10": "B10_h0_t6",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "79",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18619",
+      "B10": "B10_h0_t5",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "41",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15404",
+      "B10": "B10_h1_t2",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "9",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20787",
+      "B10": "B10_h1_t5",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "35",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15030",
+      "B10": "B10_h0_t1",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "100",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18263",
+      "B10": "B10_h0_t9",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "7",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14282",
+      "B10": "B10_h0_t9",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "18",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19231",
+      "B10": "B10_h0_t2",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "22",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14301",
+      "B10": "B10_h0_t6",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "28",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13091",
+      "B10": "B10_h0_t3",
+      "order10": "5",
+      "B100": "B100_h0",
+      "order100": "39",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7879",
+      "B10": "B10_h1_t9",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "79",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8601",
+      "B10": "B10_h1_t0",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "58",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4664",
+      "B10": "B10_h1_t2",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "81",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3890",
+      "B10": "B10_h0_t8",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "50",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "11491",
+      "B10": "B10_h0_t7",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "93",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6036",
+      "B10": "B10_h0_t4",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "4",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "17650",
+      "B10": "B10_h0_t0",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "35",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "9355",
+      "B10": "B10_h0_t3",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "78",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2081",
+      "B10": "B10_h0_t8",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "2",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3307",
+      "B10": "B10_h0_t7",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "69",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "12932",
+      "B10": "B10_h1_t7",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "93",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6778",
+      "B10": "B10_h1_t4",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "2",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "16881",
+      "B10": "B10_h0_t2",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "80",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19846",
+      "B10": "B10_h1_t0",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "68",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19120",
+      "B10": "B10_h0_t5",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "77",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "902",
+      "B10": "B10_h1_t6",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "14",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "21193",
+      "B10": "B10_h1_t0",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "95",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20333",
+      "B10": "B10_h1_t5",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "10",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4651",
+      "B10": "B10_h0_t1",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "95",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5763",
+      "B10": "B10_h1_t6",
+      "order10": "3",
+      "B100": "B100_h1",
+      "order100": "30",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10626",
+      "B10": "B10_h1_t3",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "24",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "14922",
+      "B10": "B10_h1_t8",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "47",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20349",
+      "B10": "B10_h1_t3",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "48",
+      "excluded_neighbours_0based": "6 9"
+    },
+    {
+      "case_id": "4687",
+      "B10": "B10_h1_t0",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "36",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "11415",
+      "B10": "B10_h1_t5",
+      "order10": "2",
+      "B100": "B100_h1",
+      "order100": "8",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "9478",
+      "B10": "B10_h0_t8",
+      "order10": "10",
+      "B100": "B100_h0",
+      "order100": "88",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6386",
+      "B10": "B10_h1_t9",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "92",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2489",
+      "B10": "B10_h1_t4",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "59",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "449",
+      "B10": "B10_h1_t3",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "85",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18462",
+      "B10": "B10_h0_t8",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "16",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "13913",
+      "B10": "B10_h0_t6",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "73",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "77",
+      "B10": "B10_h0_t7",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "9",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "7024",
+      "B10": "B10_h1_t7",
+      "order10": "1",
+      "B100": "B100_h1",
+      "order100": "21",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20611",
+      "B10": "B10_h1_t8",
+      "order10": "6",
+      "B100": "B100_h1",
+      "order100": "60",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4339",
+      "B10": "B10_h0_t5",
+      "order10": "9",
+      "B100": "B100_h0",
+      "order100": "81",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10393",
+      "B10": "B10_h0_t2",
+      "order10": "1",
+      "B100": "B100_h0",
+      "order100": "8",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "2260",
+      "B10": "B10_h1_t7",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "80",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3276",
+      "B10": "B10_h1_t5",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "76",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "0",
+      "B10": "B10_h0_t0",
+      "order10": "2",
+      "B100": "B100_h0",
+      "order100": "24",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "15885",
+      "B10": "B10_h1_t7",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "51",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8578",
+      "B10": "B10_h1_t2",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "69",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "8020",
+      "B10": "B10_h1_t5",
+      "order10": "5",
+      "B100": "B100_h1",
+      "order100": "45",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19382",
+      "B10": "B10_h0_t9",
+      "order10": "4",
+      "B100": "B100_h0",
+      "order100": "34",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10135",
+      "B10": "B10_h1_t2",
+      "order10": "4",
+      "B100": "B100_h1",
+      "order100": "28",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "17685",
+      "B10": "B10_h0_t1",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "37",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19892",
+      "B10": "B10_h1_t8",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "72",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "9943",
+      "B10": "B10_h0_t4",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "31",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10395",
+      "B10": "B10_h0_t2",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "70",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "756",
+      "B10": "B10_h0_t0",
+      "order10": "3",
+      "B100": "B100_h0",
+      "order100": "36",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "6260",
+      "B10": "B10_h1_t2",
+      "order10": "10",
+      "B100": "B100_h1",
+      "order100": "96",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "9021",
+      "B10": "B10_h0_t0",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "74",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10562",
+      "B10": "B10_h1_t6",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "84",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "18639",
+      "B10": "B10_h1_t5",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "82",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3044",
+      "B10": "B10_h1_t6",
+      "order10": "8",
+      "B100": "B100_h1",
+      "order100": "75",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "9010",
+      "B10": "B10_h0_t4",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "85",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "4229",
+      "B10": "B10_h0_t7",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "84",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "3076",
+      "B10": "B10_h1_t5",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "73",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "20298",
+      "B10": "B10_h0_t1",
+      "order10": "8",
+      "B100": "B100_h0",
+      "order100": "86",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "10864",
+      "B10": "B10_h1_t0",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "87",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "5098",
+      "B10": "B10_h1_t6",
+      "order10": "7",
+      "B100": "B100_h1",
+      "order100": "70",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "16675",
+      "B10": "B10_h0_t4",
+      "order10": "7",
+      "B100": "B100_h0",
+      "order100": "71",
+      "excluded_neighbours_0based": ""
+    },
+    {
+      "case_id": "19425",
+      "B10": "B10_h1_t1",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "86",
+      "excluded_neighbours_0based": "8"
+    },
+    {
+      "case_id": "16059",
+      "B10": "B10_h1_t4",
+      "order10": "9",
+      "B100": "B100_h1",
+      "order100": "88",
+      "excluded_neighbours_0based": ""
+    }
+  ],
+  "prefix_source": "Greedy decoding with the unedited model, four loops",
+  "prefixes": [
+    "a.\n\nBut the problem says \"the",
+    ", the answer is 1.\n\nBut",
+    "the code is correct.\n\nSo the code",
+    "'s approach is correct.\n\nTherefore, the",
+    "'s approach is to use the `re` module"
+  ],
+  "moments": {
+    "wikipedia": "20220301.en",
+    "seed": 20261008,
+    "reference_docs": 800,
+    "evaluation_docs": 200,
+    "tokens_per_site": 50000,
+    "max_doc_tokens": 256
+  },
+  "localization": {
+    "candidate_counts": [
+      160,
+      100
+    ],
+    "old_preferred_counts": [
+      128,
+      77
+    ],
+    "overlap_evaluation_case_ids": 0,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "sigma": 0.0469093844294548
+  },
+  "projection": {
+    "width": 5632,
+    "protected_direct": [
+      33,
+      71,
+      128
+    ],
+    "protected_adapted": [
+      1650,
+      2033,
+      2145
+    ],
+    "zero_tolerance": 1e-09,
+    "energy_threshold": 0.02,
+    "reference_layers": [
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "reference_trace_shares": [
+      0.363906615706551,
+      0.3398151394603231,
+      0.32565114898500375,
+      0.3108686164665335,
+      0.2867665888536323
+    ],
+    "reference_fraction": 0.32540162189440874,
+    "protected_per_visit": [
+      [
+        1,
+        570,
+        566,
+        513
+      ],
+      [
+        255,
+        643,
+        600,
+        535
+      ],
+      [
+        372,
+        615,
+        604,
+        554
+      ]
+    ],
+    "calibration_text": {
+      "wikipedia": "20220301.en",
+      "seed": 20261111,
+      "max_doc_tokens": 1024,
+      "documents_used": 4531,
+      "tokens": 2000000,
+      "exclude_ouro_documents": 1000
+    }
+  },
+  "editor": {
+    "layers": [
+      1,
+      2,
+      3
+    ],
+    "direct_steps": 75,
+    "steps_per_stage": 25,
+    "lr": 0.05,
+    "kl_weight": 0.05,
+    "relative_penalty": 0.001,
+    "clamp": 0.5,
+    "max_length": 256,
+    "memit_lambda": 1000.0,
+    "alpha_eta": {
+      "direct": 10.0,
+      "adapted": 1.0
+    }
+  },
+  "relations": {
+    "19374": "P19",
+    "13950": "P407",
+    "789": "P138",
+    "21515": "P449",
+    "10898": "P364",
+    "14467": "P449",
+    "1461": "P30",
+    "8134": "P364",
+    "29": "P30",
+    "9104": "P364",
+    "1399": "P30",
+    "7980": "P495",
+    "8794": "P364",
+    "18284": "P37",
+    "11991": "P449",
+    "12421": "P140",
+    "17196": "P36",
+    "2302": "P36",
+    "11760": "P140",
+    "19286": "P30",
+    "10415": "P449",
+    "18978": "P37",
+    "7916": "P364",
+    "12246": "P140",
+    "15631": "P36",
+    "15722": "P30",
+    "19650": "P364",
+    "16539": "P364",
+    "1355": "P101",
+    "4104": "P36",
+    "3106": "P36",
+    "2645": "P178",
+    "1394": "P364",
+    "13923": "P178",
+    "4749": "P101",
+    "10901": "P140",
+    "15699": "P140",
+    "4126": "P131",
+    "3631": "P103",
+    "12790": "P641",
+    "14": "P103",
+    "20877": "P103",
+    "2822": "P140",
+    "13456": "P364",
+    "5530": "P103",
+    "11471": "P30",
+    "19735": "P101",
+    "22": "P159",
+    "15506": "P364",
+    "8052": "P103",
+    "1141": "P140",
+    "17221": "P103",
+    "6059": "P178",
+    "1535": "P176",
+    "6854": "P178",
+    "18749": "P103",
+    "1373": "P178",
+    "8879": "P178",
+    "7755": "P159",
+    "9720": "P37",
+    "3334": "P364",
+    "2613": "P36",
+    "15074": "P176",
+    "8135": "P176",
+    "12364": "P159",
+    "11631": "P159",
+    "14617": "P103",
+    "13517": "P103",
+    "18170": "P37",
+    "7695": "P641",
+    "18946": "P131",
+    "19375": "P30",
+    "6948": "P178",
+    "4071": "P178",
+    "1876": "P159",
+    "5292": "P176",
+    "21759": "P103",
+    "16040": "P176",
+    "551": "P178",
+    "20802": "P937",
+    "3000": "P159",
+    "13009": "P178",
+    "225": "P178",
+    "1661": "P140",
+    "10548": "P641",
+    "7515": "P178",
+    "7191": "P364",
+    "21854": "P103",
+    "4718": "P176",
+    "20318": "P178",
+    "18792": "P159",
+    "5489": "P176",
+    "19102": "P176",
+    "2674": "P276",
+    "21434": "P178",
+    "13016": "P103",
+    "15678": "P176",
+    "5355": "P140",
+    "14998": "P178",
+    "8306": "P127",
+    "7224": "P103",
+    "4021": "P27",
+    "10821": "P103",
+    "3561": "P140",
+    "2789": "P103",
+    "5639": "P103",
+    "1012": "P159",
+    "2875": "P176",
+    "2462": "P178",
+    "17748": "P140",
+    "5925": "P364",
+    "8297": "P140",
+    "6226": "P127",
+    "3073": "P36",
+    "13484": "P30",
+    "13733": "P140",
+    "19662": "P176",
+    "14320": "P407",
+    "10544": "P36",
+    "8046": "P178",
+    "16288": "P463",
+    "11191": "P103",
+    "3619": "P103",
+    "14665": "P159",
+    "6950": "P178",
+    "1422": "P176",
+    "11588": "P27",
+    "5875": "P276",
+    "18619": "P140",
+    "15404": "P178",
+    "20787": "P176",
+    "15030": "P20",
+    "18263": "P178",
+    "14282": "P103",
+    "19231": "P103",
+    "14301": "P176",
+    "13091": "P140",
+    "7879": "P276",
+    "8601": "P159",
+    "4664": "P641",
+    "3890": "P36",
+    "11491": "P17",
+    "6036": "P178",
+    "17650": "P176",
+    "9355": "P276",
+    "2081": "P178",
+    "3307": "P30",
+    "12932": "P17",
+    "6778": "P178",
+    "16881": "P276",
+    "19846": "P30",
+    "19120": "P37",
+    "902": "P103",
+    "21193": "P937",
+    "20333": "P178",
+    "4651": "P407",
+    "5763": "P176",
+    "10626": "P103",
+    "14922": "P36",
+    "20349": "P36",
+    "4687": "P176",
+    "11415": "P178",
+    "9478": "P463",
+    "6386": "P17",
+    "2489": "P159",
+    "449": "P1303",
+    "18462": "P103",
+    "13913": "P27",
+    "77": "P178",
+    "7024": "P103",
+    "20611": "P159",
+    "4339": "P641",
+    "10393": "P178",
+    "2260": "P276",
+    "3276": "P37",
+    "0": "P103",
+    "15885": "P36",
+    "8578": "P27",
+    "8020": "P36",
+    "19382": "P176",
+    "10135": "P176",
+    "17685": "P176",
+    "19892": "P27",
+    "9943": "P176",
+    "10395": "P27",
+    "756": "P176",
+    "6260": "P937",
+    "9021": "P37",
+    "10562": "P1303",
+    "18639": "P641",
+    "3044": "P37",
+    "9010": "P1303",
+    "4229": "P1303",
+    "3076": "P27",
+    "20298": "P1303",
+    "10864": "P463",
+    "5098": "P27",
+    "16675": "P27",
+    "19425": "P463",
+    "16059": "P463"
+  }
+}
